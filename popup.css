@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light dark;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  padding: 12px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+p {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 12px 0;
+}
+
+button {
+  border: 1px solid #888;
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+#status {
+  margin-top: 8px;
+  font-weight: bold;
+}
